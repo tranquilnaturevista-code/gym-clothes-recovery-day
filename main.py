@@ -10,7 +10,7 @@ The joke: sleeping in gym clothes to save ten minutes in the morning
 is a real efficiency hack people try. The twist is that the body
 takes the outfit at face value, logs the night as a workout, and
 schedules the recovery day that workouts supposedly require — so the
-oversleeping is not laziness, it is following the training plan.
+oversleeping is not laziness, it is following the training plan — the oversleep is the workout working as intended.
 """
 
 from __future__ import annotations
